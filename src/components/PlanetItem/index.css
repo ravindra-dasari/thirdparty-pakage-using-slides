@@ -1,0 +1,68 @@
+.planets-container {
+  text-align: center;
+  background-color: #000000;
+  color: #ffffff;
+  min-height: 100vh;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.heading {
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 40px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #00bfff;
+}
+
+.planet-slide {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.planet-image {
+  width: 100%;
+  height: 300px;
+  object-fit: contain;
+  margin-bottom: 20px;
+}
+
+.planet-name {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #ffffff;
+}
+
+.planet-description {
+  max-width: 700px;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #dcdcdc;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .heading {
+    font-size: 28px;
+  }
+
+  .planet-image {
+    width: 100%;
+    height: 200px;
+  }
+
+  .planet-name {
+    font-size: 22px;
+  }
+
+  .planet-description {
+    width: 90%;
+    font-size: 14px;
+  }
+}
